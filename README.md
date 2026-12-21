@@ -35,7 +35,7 @@ The counts below are carried over from the supplied checklist and have not been 
 
 | Name of Topic                                     | Number of Rooms | Number of Completed Rooms |
 | ------------------------------------------------- | :-------------: | :-----------------------: |
-| **[Introductory Rooms](#intro-rooms)**            |     **10**      |          **02**           |
+| **[Introductory Rooms](#intro-rooms)**            |     **10**      |          **3**            |
 | **[Linux Fundamentals](#linux-fundamentals)**     |      **5**      |                           |
 | **[Windows Fundamentals](#windows-fundamentals)** |      **3**      |                           |
 | **[Basic Rooms](#basics-rooms)**                  |      **9**      |                           |
@@ -75,7 +75,7 @@ The counts below are carried over from the supplied checklist and have not been 
 
 - [x] [TryHackMe | How to use TryHackMe](https://tryhackme.com/room/howtousetryhackme)
 
-- [ ] [TryHackMe | Welcome](https://tryhackme.com/room/welcome)
+- [x] [TryHackMe | Welcome](https://tryhackme.com/room/welcome)
 
 - [ ] [TryHackMe | Tutorial](https://tryhackme.com/room/tutorial)
 
